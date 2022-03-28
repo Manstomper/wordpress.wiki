@@ -1,3 +1,11 @@
+## Import and export a database dump
+
+You may need to manually replace the site URL when importing a dump.
+
+Import: `docker compose exec mysql mysql -u"root" -p"password" wordpress < dump-import.sql`
+
+Export: `docker compose exec mysql mysqldump -u"root" -p"password" wordpress > dump-export.sql`
+
 ## Update PHP, Node or nginx
 
 Edit Dockerfile, build the image and change version in .env. When changing node major version, also change `"engines"` in package.json
