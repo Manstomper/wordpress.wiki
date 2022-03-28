@@ -1,4 +1,4 @@
-## Change version of image such as PHP or Node
+## Update PHP, Node or nginx
 
 Edit Dockerfile, build the image and change version in .env. When changing node major version, also change `"engines"` in package.json
 
