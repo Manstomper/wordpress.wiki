@@ -6,6 +6,8 @@ If composer.json is missing `allow-plugins`, non-interactive mode will add entri
 
 If for any reason your build script in package.json starts with `webpack ...` instead of `webpack-dev-server ...`, Stylelint gets confused over its location. Change the context in webpack.config.dev.js to the root of the asset source directory.
 
-```new StylelintPlugin({
+```
+new StylelintPlugin({
   context: path.resolve(__dirname),
-}),```
+}),
+```
