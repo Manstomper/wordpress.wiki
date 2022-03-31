@@ -1,4 +1,4 @@
-## composer fails to install some dependencies
+## Composer fails to install some dependencies
 
 If composer.json is missing `allow-plugins`, non-interactive mode will add entries but set them to false. Change the values to `true`.
 
