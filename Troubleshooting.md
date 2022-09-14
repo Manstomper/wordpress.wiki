@@ -2,7 +2,8 @@
 
 If composer.json is missing `allow-plugins`, non-interactive mode will add entries but set them to false. Change the values to `true`. You may need to add the entries manually.
 
-```"config": {
+```
+"config": {
   ...
   "allow-plugins": {
     "composer/installers": true,
@@ -12,4 +13,5 @@ If composer.json is missing `allow-plugins`, non-interactive mode will add entri
     "koodimonni/composer-dropin-installer": true,
     ...
   }
-},```
+},
+```
