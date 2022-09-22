@@ -1,8 +1,8 @@
 ## Import and export database dump
 
-Import: `docker compose exec mysql mysql -u"root" -p"password" wordpress < dump-import.sql`
+Export: `docker compose exec mysql mysqldump -u"root" -p"password" wordpress > dump.sql`
 
-Export: `docker compose exec mysql mysqldump -u"root" -p"password" wordpress > dump-export.sql`
+Import: `docker exec -i $(docker-compose ps -q mysql) mysql -u"root" -p"password" < filename.sql`
 
 ## Update PHP, nginx and Node
 
